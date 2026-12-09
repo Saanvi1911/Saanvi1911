@@ -1,6 +1,6 @@
 # Saanvi Singh 👩‍💻
 
-**Computer Science Undergrad · Competitive Programmer · Aspiring Software Engineer**  
+**Computer Science Undergrad (2026-2030) · Competitive Programmer · Aspiring Software Engineer**  
 
  Hey! I am a First year student at Jaypee University of Information Technology (JUIT) Solan, pursuing Batchelor of Technology in Computer Science Engineering. 
  Currently I'm learning Data structures and also practicing on Codeforces. 
